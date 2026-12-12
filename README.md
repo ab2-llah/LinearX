@@ -23,5 +23,5 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/ab2-llah/LinearX.git]
-   (https://github.com/ab2-llah/LinearX.git)
+   git clone https://github.com/ab2-llah/LinearX.git
+   
