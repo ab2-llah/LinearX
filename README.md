@@ -18,7 +18,7 @@
 - Flask
 - HTML5
 - CSS3
-
+- NumPy
 ## Installation & Run
 
 # 1. Clone the repository
